@@ -1,0 +1,4 @@
+<includeonly>{{#invoke:BengaliDate|main|year={{{year|}}}|month={{{month|}}}|day={{{day|}}}|_cache={{CURRENTTIMESTAMP}}}}</includeonly><noinclude>
+{{নথি}}
+<!-- Add categories to the /doc subpage, not here! -->
+</noinclude>
